@@ -2382,8 +2382,8 @@ ${safetyText}`;
                     kind="pill"
                     icon={<Server size={18} />}
                     tone="teal"
-                    label="院內 GMR"
-                    sub={gmrNodeLabel || (gmrPin ? "已設 PIN" : "自動連線")}
+                    label="院內 GMR / PIN"
+                    sub={gmrNodeLabel || (gmrPin ? "已設 PIN" : "設定存取 PIN")}
                     onClick={() => setIsGmrSetupOpen(true)}
                   />
                   <ControlTile
